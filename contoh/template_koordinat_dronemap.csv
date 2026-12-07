@@ -1,0 +1,7 @@
+﻿grup,tipe,nama,lintang,bujur
+CONTOH DMS (hapus),batas,P1,"1° 1' 15,28"" LU","101° 0' 40,91"" BT"
+CONTOH DMS (hapus),batas,P2,"1° 1' 15,22"" LU","101° 0' 44,05"" BT"
+CONTOH DMS (hapus),batas,P3,"1° 1' 11,00"" LU","101° 0' 44,10"" BT"
+CONTOH DESIMAL (hapus),blok,A1,1.020911,101.011365
+CONTOH DESIMAL (hapus),blok,A2,1.020895,101.012240
+CONTOH DESIMAL (hapus),blok,A3,1.019800,101.012260
